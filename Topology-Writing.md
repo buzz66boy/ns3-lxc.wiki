@@ -1,7 +1,5 @@
 Basic Guide on how to write a topology file
 
-# README - Topology Syntax
-
 A Topology in it's most basic form consists of nodes and links between nodes. The point of connection between a link and a node is an interface. This syntax built on top of the YAML
 language relies heavily on the use of interfaces (ifaces) and the ability to "provide" (to have an interface not connected to a link) or to "accept" them (have an unconnected end of
 a link).
