@@ -10,6 +10,7 @@ YAML topology reading with template support.
 - nodes
 - applications
 - links
+- commands
 - sub topologies
 - position
 - rotation
