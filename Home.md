@@ -17,5 +17,5 @@ A list of useful pages is below.
 - Topologies
 - Nodes
 - Links
-Applications
-Commands
+- Applications
+- Commands
