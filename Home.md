@@ -2,7 +2,9 @@ Welcome to the ns3-lxc wiki!
 
 A list of useful pages is below.
 
-[Releases](https://github.com/buzz66boy/ns3-lxc/wiki/Releases): Current Release (None)
+### [Releases](https://github.com/buzz66boy/ns3-lxc/wiki/Releases):
+- Current Release (None)
+- Upcoming Release: v0.1 (June 2017)
 
 ### Tutorials:
 - [Topology Writing](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing)
