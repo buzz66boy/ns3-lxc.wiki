@@ -4,8 +4,7 @@ A list of useful pages is below.
 
 ### [Releases](https://github.com/buzz66boy/ns3-lxc/wiki/Releases):
 - Current Release (None)
-- Upcoming Release: v0.1 (June 2017)
-
+- Upcoming Release: [v0.1 (June 2017)](https://github.com/buzz66boy/ns3-lxc/wiki/Release-v0.1)
 ### Tutorials:
 - [Topology Writing](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing)
 - Adding Application Support
@@ -13,7 +12,6 @@ A list of useful pages is below.
 - Adding Node Support
 
 ### Topology Syntax Guide:
-- General Principles
 - Topologies
 - Nodes
 - Links
