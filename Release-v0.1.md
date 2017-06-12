@@ -1,21 +1,18 @@
 This is the first release for the ns3-lxc project, slated for June 2017.
 
 The v0.1 release is focused on providing the project’s core functionality including:
-YAML topology reading with template support.
-
-
-### Supporting tags for:
-- ifaces (interfaces), ifacesProvided, ifacesAccepted
-- templates
-- nodes
-- applications
-- links
-- commands
-- sub topologies
-- position
-- rotation
-- ip offsets
-- link subnets
+- YAML topology reading with template support, supporting tags for:
+    - ifaces (interfaces), ifacesProvided, ifacesAccepted
+    - templates
+    - nodes
+    - applications
+    - links
+    - commands
+    - sub topologies
+    - position
+    - rotation
+    - ip offsets
+    - link subnets
 - LXC, Bridge, and Tap generation
 - Automated ns-3 script writing
 - ns-3 link support for the following modules:
