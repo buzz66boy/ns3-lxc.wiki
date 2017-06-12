@@ -17,7 +17,7 @@ The v0.1 release is focused on providing the project’s core functionality incl
 - Automated ns-3 script writing
 - ns-3 link support for the following modules:
     - Wi-Fi: variable bandwidth and latency
-    - CSMA: variable bandwidth and latency
+    - CSMA: variable bandwidth
     - Fixed Mobility
     - Waypoint Mobility
     - NetAnim
