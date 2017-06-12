@@ -24,7 +24,7 @@ The v0.1 release is focused on providing the project’s core functionality incl
 - Aggregation of simulation output (logs, animations, and pcap files)
 - IPv4 support for ifaces and links
 - Set of example topologies
-- Automated testing with various test case topologies
+- Various test case topologies
 - Container support for:
     - Arch Linux, Fedora, and Ubuntu containers
     - Instantiation of various container types (e.g. an Ubuntu LXC connected to an Arch LXC)
