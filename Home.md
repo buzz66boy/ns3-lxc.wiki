@@ -14,7 +14,7 @@ A list of useful pages is below.
 - Adding Node Support
 
 ### Topology Syntax Guide:
-- Topologies
+- [Topologies](https://github.com/buzz66boy/ns3-lxc/wiki/Topologies-%7C-Topology-Syntax-Guide)
 - Nodes
 - Links
 - Applications
