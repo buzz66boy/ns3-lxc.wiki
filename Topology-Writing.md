@@ -1,11 +1,48 @@
-Basic Guide on how to write a topology file
+A basic guide on how to write a topology file.
+
+## Basic YAML
+A basic understanding of YAML is useful and will be covered below, however YAML supports many advanced features. Here is an interesting tutorial: https://learnxinyminutes.com/docs/yaml/
+
+You can play around with YAML here: http://yaml-online-parser.appspot.com/
+
+### Maps
+Maps are simply key-value pairs denoted by a colon (":").
+
+```yaml
+mapKey: mapValue
+
+mapKey:
+  submapKey1 : submapVal1 #the value for mapKey is a map of its own (submap) through indenting
+```
+
+### Sequences
+Sequence items are denoted by a dash ("-").
+```yaml
+- list item 1
+- list item 2
+- list item 3
+```
+
+### Combined
+```yaml
+Key:
+  valueSubMap:
+    - item 1
+    - item 2
+  valueSubMap2:
+    - item 3
+    - item 4
+```
+
+NOTE: YAML is a superset of json, and json syntax can be used for sequences and maps (see aforementioned tutorial).
+
+Now that we understand the basics of YAML, let's move on to writing topologies.
+
+## Topology Writing Preface
 
 A Topology in it's most basic form consists of nodes and links between nodes. The point of connection between a link and a node is an interface. This syntax built on top of the YAML
 language relies heavily on the use of interfaces (ifaces) and the ability to "provide" (to have an interface not connected to a link) or to "accept" them (have an unconnected end of
 a link).
-
-
-Let's now look at how to declare simple links and nodes.
 
 ## Simple Declarations
 
@@ -23,8 +60,8 @@ A simple, unconnected CSMA link (comments denoted by '#'):
 link:
     - simpleCsma:           # Name of link I am creating
         type: csma          # type of link (relates to a type of NS-3 link)
-        ifacesAccepted:     # declaring that there are unconnected 
-            - first         # naming the interface acceptors to reference
+        ifacesAccepted:     # declaring that there are unconnected link ends
+            - first         # naming the interface acceptors for future reference
             - second
 ```
 
@@ -113,7 +150,7 @@ includes:
     - nodeTemplates                 # List other files referenced
     - linkTemplates
 
-myTopology:
+myTopology:                             # Explicit declaration of topology name (as opposed to implicit using filename)
     nodes:                              # Declare nodes
         - myNode:                       # Name of instantiated nodes
             template: 1ethNode          # Which template to instantiate these nodes from
@@ -174,11 +211,33 @@ twoSimpleTops:
 When using templates for nodes, links, or topologies, an important factor to understand is the use of inheritance and how it applies to those structures.
 
 In the scope of this project, inheritance refers to the sharing of attributes between a template and it's child element. In much the same way as Object-Oriented
-Programming, child element's declared attributes should override the attributes of the template (NOTE: the ability to override attributes is only partially supported as of 25 May '17). 
+Programming, child element's declared attributes should override the attributes of the template (NOTE: the ability to override attributes is only partially supported as of 25 May '17, see the topology item's wiki page). 
 
 ## IP/MAC Address Assignment
 
 IPs are assigned to interfaces when they are connected to an IfaceAcceptor/Link
+
+Look back at the twoSimpleTops topology, and notice that both of the sub topologies instantiated have the same internal IP addresses (10.0.0.1 and 10.0.0.2). This can be problematic for routing decisions, so the "offset" tag can be used. This offset is applied to all of the IP addresses assigned within the topology being offset.
+
+### Offset twoSimpleTops.yaml
+```yaml
+includes:
+    - simpleTop
+
+twoSimpleTops:
+    topologies:
+        - simpleTopology:                      #Instantiate two instances of simpleTop
+            template: simpleTop
+            num: 2
+            offset: 
+                simpleTopology_2: 0.0.1.0 #Adds 0.0.1.0 to all ip addresses in sub top
+    links:
+        - linkThem:
+            type: csma
+            ifaces:
+                - simpleTopology_1 looseIface 11.0.0.1   #Reference the ifaces by what they were named in the ifacesProvided of the subTopology
+                - simpleTopology_2 looseIface 11.0.0.2
+```
 
 
 ## Positions and Rotations
