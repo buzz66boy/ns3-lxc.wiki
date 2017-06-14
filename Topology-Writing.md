@@ -42,7 +42,7 @@ Now that we understand the basics of YAML, let's move on to writing topologies.
 
 A Topology in it's most basic form consists of nodes and links between nodes. The point of connection between a link and a node is an interface. This syntax built on top of the YAML
 language relies heavily on the use of interfaces (ifaces) and the ability to "provide" (to have an interface not connected to a link) or to "accept" them (have an unconnected end of
-a link).
+a link). In addition, only one topology should be declared per file, and the filename should match the topology name (with the addition of a ".yaml"). This allows for proper inclusion (see below).
 
 ## Simple Declarations
 
@@ -239,5 +239,58 @@ twoSimpleTops:
                 - simpleTopology_2 looseIface 11.0.0.2
 ```
 
-
 ## Positions and Rotations
+
+Nodes and topologies are positionable; able to be placed distant for each other in a virtual 3D space through ns-3's mobility modules. Positions can be time-based, so that nodes/topologies move relative to each other during the simulation. LocationTopology below is an example of static and time-based positioning of nodes.
+```yaml ### locationTopology.yaml
+LocationTopology:
+    nodes:
+        - node1:
+            iface: eth0
+            position: 0 10 0 #static x, y, z position
+        - node2:
+            iface: eth0
+            positions: #moving node
+                0: 0 0 0 #time is key (0), mapped to x, y, z
+                10: 0 5 0 #time 10, position 0, 5, 0
+                20: 0 30 0 #time 20, pos 0, 30, 0
+        - node3: #the same thing done via templating
+            iface: eth0
+            positions:
+                node3_1: 0 10 0 #key to positions sub map is node name
+                node3_2:
+                    0: 0 0 0
+                    10: 0 5 0
+                    20: 0 30 0
+```
+
+
+In addition, ns3-lxc allows these positions to be rotated at the topology level. Rotating a topology rotates its sub topology's and node's positions (and hence movements) around the topologies base position.
+
+```yaml ### rotatedTop.yaml
+include: locationTopology
+RotatedTop:
+    topologies:
+        - locTop1:
+            template: LocationTopology
+            position: 100 0 0 #add 100 0 0 to every position within this sub topology
+            rotation: 180 #rotate top's positions by 180 degrees around 100 0 0
+        - locTop2:
+            template: LocationTopology
+            positions:
+                0: 20 0 0 #rotation is maintained even through movement
+                33: 20 30 3
+            rotation: 90
+        - locTop3: #the same as above but declared via anonymous templating
+            template: LocationTopology
+            num: 2
+            positions:
+                locTop3_1: 100 0 0
+                locTop3_2:
+                    0: 20 0 0
+                    33: 20 30 3
+            rotations:
+                locTop3_1: 180
+                locTop3_2: 90
+
+```
