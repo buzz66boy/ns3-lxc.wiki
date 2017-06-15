@@ -13,10 +13,10 @@ A list of useful pages is below.
 - Adding Link Support
 - Adding Node Support
 
-### Topology Syntax Guide
+### [Topology Syntax Guide](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Syntax-Guide)
 ### Quick Reference:
 - [Topologies](https://github.com/buzz66boy/ns3-lxc/wiki/Topologies-%7C-Topology-Syntax-Guide)
-- sub topologies
+- Sub Topologies
 - [Nodes](https://github.com/buzz66boy/ns3-lxc/wiki/Nodes-%7C-Topology-Syntax-Guide)
 - [Links](https://github.com/buzz66boy/ns3-lxc/wiki/Links-%7C-Topology-Syntax-Guide)
 - Applications
