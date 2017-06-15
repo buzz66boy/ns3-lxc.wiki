@@ -1,4 +1,4 @@
-A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes, Links, Applications, Commands, and sub-topologies (topologies used within the topology).
+A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes, Links, Applications, Commands, and sub-topologies (topologies used within the topology). It is highly recommended to look at the [Topology Writing Tutorial](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing) to get a grasp on how Topologies are written. Below are the technical details with a few examples.
 
 ## Supported Flags (examples below)
 - [include[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
