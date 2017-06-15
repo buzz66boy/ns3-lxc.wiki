@@ -1,6 +1,6 @@
 Guide for how to write Topologies and their sub-elements. Each page contains supported flags and a few examples, along with explanations of tag usage.
 
-This guide is meant to complement the [**Topology Writing Tutorial**](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing). It is highly recommended to review the tutorial before consulting the pages in the guide.
+This guide is meant to complement the [**Topology Writing Tutorial**](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing). It is highly recommended to review the tutorial before consulting the pages in this guide.
 
 ### Key Topology Elements
 - [Topologies](https://github.com/buzz66boy/ns3-lxc/wiki/Topologies-%7C-Topology-Syntax-Guide)
