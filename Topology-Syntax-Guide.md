@@ -1,0 +1,28 @@
+Guide for how to write Topologies and their sub-elements. Each page contains supported flags and a few examples, along with explanations of tag usage.
+
+This guide is meant to complement the [**Topology Writing Tutorial**](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing). It is highly recommended to review the tutorial before consulting the pages in the guide.
+
+### Key Topology Elements
+- [Topologies](https://github.com/buzz66boy/ns3-lxc/wiki/Topologies-%7C-Topology-Syntax-Guide)
+- Sub Topologies
+- [Nodes](https://github.com/buzz66boy/ns3-lxc/wiki/Nodes-%7C-Topology-Syntax-Guide)
+- [Links](https://github.com/buzz66boy/ns3-lxc/wiki/Links-%7C-Topology-Syntax-Guide)
+- Applications
+- Commands
+- [Includes](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
+- Ifaces Accepted
+- Ifaces Provided
+- Accept Ifaces
+- Time
+
+### Supporting Flags
+- time
+- template
+- position[s]
+- rotation
+- type
+- iface[s]/interface[s]
+- latency
+- bandwidth
+- cidr/subnetMask
+- **User Specified Flags**
