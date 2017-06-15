@@ -33,7 +33,6 @@ nodes:
 ```
 
 A node with a position, using a template (inherit attributes from another node), and specifying commands:
-```
 ```yaml
 # ...
 nodes:
