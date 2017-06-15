@@ -3,7 +3,7 @@ A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes
 ## Supported Flags (examples below)
 - [include[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
 - [time](https://github.com/buzz66boy/ns3-lxc/wiki/Time-%7C-Topology-Syntax-Guide)
-- node[s]
+- [node[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Nodes-%7C-Topology-Syntax-Guide)
 - link[s]
 - topology (or topologies), referred to as sub topologies
 - position[s]
