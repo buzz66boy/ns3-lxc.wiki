@@ -5,4 +5,5 @@
 - Automated testing
 
 It may contain:
-- A simple multi-ns3-sim approach to utilize multiple threads, each ns-3 script simulating a single link
+- pure ns-3 simulated nodes with event-based simulation
+- A simple multi-ns3-sim approach to utilize multiple threads with containers, each ns-3 script simulating a single link
