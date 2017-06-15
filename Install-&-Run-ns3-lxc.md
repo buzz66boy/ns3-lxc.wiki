@@ -47,8 +47,8 @@ make -j8
 
 ## Program Options (help text)
 usage: 'sudo bin/ns3lxc pathToTopology [-n] [-c] [-s] [-g] [-h]'
--n: write only ns-3 script SUDO NOT REQUIRED
--c: cleanup mode, teardown bridges, taps, and containers
--s: spawn mode, do not teardown after simulation completion
--g: GDB mode, run ns-3 script with GDB
--h: show this help text
+- -n: write only ns-3 script SUDO NOT REQUIRED
+- -c: cleanup mode, teardown bridges, taps, and containers
+- -s: spawn mode, do not teardown after simulation completion
+- -g: GDB mode, run ns-3 script with GDB
+- -h: show this help text
