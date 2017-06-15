@@ -5,6 +5,12 @@ A basic understanding of YAML is useful and will be covered below, however YAML 
 
 You can play around with YAML here: http://yaml-online-parser.appspot.com/
 
+### Comments
+Comments are denoted by a '#'
+```yaml
+# this is a comment
+```
+
 ### Maps
 Maps are simply key-value pairs denoted by a colon (":").
 
