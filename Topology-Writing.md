@@ -1,4 +1,4 @@
-A basic guide on how to write a topology file.
+A basic guide on how to write a topology file. A good starting point for topology writing, for more detailed information visit the [Topology Syntax Guide](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Syntax-Guide).
 
 ## Basic YAML
 A basic understanding of YAML is useful and will be covered below, however YAML supports many advanced features. Here is an interesting tutorial: https://learnxinyminutes.com/docs/yaml/
