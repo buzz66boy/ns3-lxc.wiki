@@ -1,6 +1,7 @@
 A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes, Links, Applications, Commands, and sub-topologies (topologies used within the topology).
 
-### Supported Flags (examples below)
+## Supported Flags (examples below)
+- time
 - node[s]
 - link[s]
 - topology (or topologies), referred to as sub topologies
@@ -12,5 +13,68 @@ A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes
 - ifacesAccepted
 - acceptIface[s]
 
-### Basics
-One primary topology can be declared per file. For ease of use (especially for includes), the name of the file should be the name of the topology (caps on first letter optional). Example: the SimpleNetwork topology should be in the simpleNetwork.yaml file.
+## Basics
+One primary topology can be declared per file. For ease of use (especially for includes), the name of the file must be the name of the topology (caps on first letter optional). Example: the SimpleNetwork topology should be in the simpleNetwork.yaml file.
+
+## Examples
+Note: More examples can be found in the resources folder of the repository, or the [Topology Writing Guide](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing).
+
+A simple example of a topology:
+
+```yaml simpleTop.yaml
+nodes:
+  - node1:
+      iface: eth0
+  - node2:
+      iface: eth0
+link:
+  - connectThem:
+      ifaces:
+        - node1 eth0 10.0.0.1
+        - node2 eth0 10.0.0.2
+```
+
+This is a topology using many of the flags:
+
+```yaml ### myTopology.yaml
+includes:
+  - singleLinkTop # fake topology, using it as a single node (with two eths) connected to a csma link with an iface Accepted
+
+time: 30 #seconds
+
+MyTopology:
+  position: 100 0 0
+  rotation: 90 #rotates node positions within top
+  nodes:
+    - myNode:
+        iface: eth0
+    - 4ethNode:
+        ifaces:
+          - eth0
+          - eth1
+          - eth2
+          - eth3
+  topologies:
+    - singleTop:
+        offset: 0.0.2.0
+        template: SingleLinkTop
+
+  links:
+    - csmaLink:
+        type: csma
+        ifaces:
+          - myNode eth0 10.0.0.1
+          - 4ethNode eth0 10.0.0.2
+    - link2:
+        type: csma
+        ifaces:
+          - 4ethNode eth2 10.0.1.1
+          - singleTop extraEth
+
+  acceptIface:
+    - singleTop acceptor: 4ethNode eth1 10.0.2.1
+  ifacesProvided:
+    - 4ethIface: 4ethNode eth3
+
+  
+```
