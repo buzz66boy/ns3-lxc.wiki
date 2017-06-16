@@ -43,7 +43,18 @@ Because we are moving the topology while nodes are moving inside it, the actual 
 ```
 
 ### How are positions affected by Rotations?
-Rotations rotate the position of nodes and sub topologies relative to the center of the higher level topology (even if it's moving). For example, if we applied a rotation to the examples above, the nodes would have actual positions of:
+Rotations rotate the position of nodes and sub topologies relative to the center of the higher level topology (even if it's moving). For example, if we applied a rotation to the examples above such as:
+```yaml
+topologies:
+  - topAbove:
+      rotation: 180
+      template: theTopAboveThisOne
+      positions: # the whole topology will move with the nodes moving relative to its center
+        0: 10 0 0
+        20: 10 20 0
+```
+
+The nodes would have actual positions of:
 ```yaml
 - node1:
     positions:
@@ -55,3 +66,5 @@ Rotations rotate the position of nodes and sub topologies relative to the center
       10: 0 10 0 # 10-10, 10-0, 0-0
       20: -90 20 0 # 10-100, 20-0, 0-0
 ```
+
+NOTE: Applying the rotation does not affect the positions specified on the same level of that topology.
