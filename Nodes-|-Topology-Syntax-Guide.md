@@ -3,7 +3,7 @@ NOTE: Advanced node support will be expanded in future releases.
 Nodes are representations of a computer on a network. Nodes correspond 1-to-1 with Linux Containers, unless the user has specified a different node implementation.
 
 ## Flags Supported
-- position[s]: static position or map of "time: x y z" values.
+- [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide): static position or map of "time: x y z" values.
 - iface[s]/interface[s]: list of interface names
 - type: type of the node, used for instantiation via NodeTypeMap
 - template: node to inherit attributes from
