@@ -5,7 +5,7 @@ Usually, sub topologies will inherit attributes from a template topology (declar
 
 ### Templated Sub Topology Flags Supported
 - [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide): center point of sub topology, map of time: x y z or static x y z location
-- rotation: rotation to apply to nodes within topology, does not affect positions declared on this level
+- [rotation](https://github.com/buzz66boy/ns3-lxc/wiki/Rotation-%7C-Topology-Syntax-Guide): rotation to apply to nodes within topology, does not affect positions declared on this level
 - offset: IP Offset to add to all IP addresses within topology
 
 ### Non-Templated Sub Topology Flags Supported
