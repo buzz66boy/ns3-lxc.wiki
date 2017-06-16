@@ -4,7 +4,7 @@ Sub Topologies are topologies created/instantiated within a [Topology](https://g
 Usually, sub topologies will inherit attributes from a template topology (declared within another file) via the 'template' tag. If a topology template is used, sub topologies MAY NOT declare nodes, links, ifacesAccepted/Provided, or any of the other typical topology tags. A sub topology inheriting from a template only supports:
 
 ### Templated Sub Topology Flags Supported
-- position[s]: center point of sub topology, map of time: x y z or static x y z location
+- [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide): center point of sub topology, map of time: x y z or static x y z location
 - rotation: rotation to apply to nodes within topology, does not affect positions declared on this level
 - offset: IP Offset to add to all IP addresses within topology
 
