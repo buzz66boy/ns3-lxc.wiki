@@ -1,18 +1,18 @@
 A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes, Links, Applications, Commands, and sub-topologies (topologies used within the topology). It is highly recommended to look at the [Topology Writing Tutorial](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing) to get a grasp on how Topologies are written. Below are the technical details with a few examples.
 
 ## Supported Flags (examples below)
-- [include[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
-- [time](https://github.com/buzz66boy/ns3-lxc/wiki/Time-%7C-Topology-Syntax-Guide)
-- [node[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Nodes-%7C-Topology-Syntax-Guide)
-- [link[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Links-%7C-Topology-Syntax-Guide)
-- [topology (or topologies), referred to as sub topologies](https://github.com/buzz66boy/ns3-lxc/wiki/Sub-Topologies-%7C-Topology-Syntax-Guide)
-- [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide)
-- [rotation](https://github.com/buzz66boy/ns3-lxc/wiki/Rotation-%7C-Topology-Syntax-Guide)
-- application[s]
-- command[s]
-- ifacesProvided
-- ifacesAccepted
-- acceptIface[s]
+- [include[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide): include other files (omitting .yaml extension)
+- [time](https://github.com/buzz66boy/ns3-lxc/wiki/Time-%7C-Topology-Syntax-Guide): specify run time in seconds
+- [node[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Nodes-%7C-Topology-Syntax-Guide): list of nodes to create
+- [link[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Links-%7C-Topology-Syntax-Guide): list of links to connect interfaces to
+- [topology (or topologies), referred to as sub topologies](https://github.com/buzz66boy/ns3-lxc/wiki/Sub-Topologies-%7C-Topology-Syntax-Guide): list of sub topologies to create
+- [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide): static position or list of time based positions
+- [rotation](https://github.com/buzz66boy/ns3-lxc/wiki/Rotation-%7C-Topology-Syntax-Guide): rotate (in degrees counter-clockwise) the nodes and sub topologies within the topology
+- application[s]: List of applications to install/run on nodes, can also be declared in node declaration
+- command[s]: list of commands to run on nodes, mapped to an application if associated with one, can also be declared in node declaration
+- ifacesProvided: variable name declaration/association list of interfaces not connected to a link
+- ifacesAccepted: variable name declaration/association list of links accepting interfaces
+- acceptIface[s]: list of ifacesAccepted from sub topologies associated with an interface to connect to
 
 ## Basics
 One primary topology can be declared per file. For ease of use (especially for includes), the name of the file must be the name of the topology (caps on first letter optional). Example: the SimpleNetwork topology should be in the simpleNetwork.yaml file.
