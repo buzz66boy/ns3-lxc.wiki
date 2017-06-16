@@ -3,7 +3,7 @@ The 'rotation' tag can only be applied to sub topologies and topologies. It rota
 Rotations are performed in degrees counter-clockwise.
 
 ### Examples
-Rotate the position of 
+Rotate the position of the nodes and sub topologies of "someOtherTemplate" Topology by 180 degrees counter-clockwise.
 ```yaml
 #...
 topologies:
