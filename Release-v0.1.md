@@ -1,4 +1,6 @@
-This is the first release for the ns3-lxc project, slated for June 2017.
+This is the first release for the ns3-lxc project, released on June 17, 2017.
+
+You can [download the release here](https://github.com/buzz66boy/ns3-lxc/releases/tag/v0.1).
 
 The v0.1 release is focused on providing the project’s core functionality including:
 - YAML topology reading with template support, supporting tags for:
