@@ -3,8 +3,8 @@ Welcome to the ns3-lxc wiki!
 A list of useful pages is below.
 
 ## [Releases](https://github.com/buzz66boy/ns3-lxc/wiki/Releases)
-- Current Release (None): Download Link
-- Upcoming Release: [v0.1 (June 2017)](https://github.com/buzz66boy/ns3-lxc/wiki/Release-v0.1)
+- Current Release [v0.1 (June 2017)](https://github.com/buzz66boy/ns3-lxc/wiki/Release-v0.1): [Download Link](https://github.com/buzz66boy/ns3-lxc/releases/tag/v0.1)
+- Upcoming Release: [v0.2 (June 2017)](https://github.com/buzz66boy/ns3-lxc/wiki/Release-v0.2)
 
 ## Tutorials
 - [Installing and Running ns3-lxc](https://github.com/buzz66boy/ns3-lxc/wiki/Install-&-Run-ns3-lxc)
