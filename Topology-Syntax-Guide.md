@@ -10,9 +10,9 @@ This guide is meant to complement the [**Topology Writing Tutorial**](https://gi
 - [Applications](https://github.com/buzz66boy/ns3-lxc/wiki/Applications-%7C-Topology-Syntax-Guide)
 - [Commands](https://github.com/buzz66boy/ns3-lxc/wiki/Commands-%7C-Topology-Syntax-Guide)
 - [Includes](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
-- Ifaces Accepted
+- [Ifaces Accepted](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesAccepted-&-acceptIfaces-%7C-Topology-Syntax-Guide)
 - [Ifaces Provided](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesProvided-%7C-Topology-Syntax-Guide)
-- Accept Ifaces
+- [Accept Ifaces](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesAccepted-&-acceptIfaces-%7C-Topology-Syntax-Guide)
 
 ### Supporting Flags
 - [time](https://github.com/buzz66boy/ns3-lxc/wiki/Time-%7C-Topology-Syntax-Guide)
