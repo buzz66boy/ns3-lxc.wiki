@@ -20,5 +20,5 @@ A list of useful pages is below.
 - [Nodes](https://github.com/buzz66boy/ns3-lxc/wiki/Nodes-%7C-Topology-Syntax-Guide)
 - [Links](https://github.com/buzz66boy/ns3-lxc/wiki/Links-%7C-Topology-Syntax-Guide)
 - [Applications](https://github.com/buzz66boy/ns3-lxc/wiki/Applications-%7C-Topology-Syntax-Guide)
-- Commands
+- [Commands](https://github.com/buzz66boy/ns3-lxc/wiki/Commands-%7C-Topology-Syntax-Guide)
 - [Includes](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
