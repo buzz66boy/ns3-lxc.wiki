@@ -8,7 +8,7 @@ Nodes are representations of a computer on a network. Nodes correspond 1-to-1 wi
 - type: type of the node, used for instantiation via NodeTypeMap
 - template: node to inherit attributes from
 - application[s]: list of applications to install on the node (can also be done at topology level separately)
-- command[s]: list of commands to run on the node (can also be done at topology level separately)
+- command[s]: list of commands to run on the node ([can also be done at topology level separately](https://github.com/buzz66boy/ns3-lxc/wiki/Commands-%7C-Topology-Syntax-Guide))
 - **User-specified Flags**: any flag not listed above is saved and passed to the NodeType to handle (if it so chooses)
 
 If a template is used for a node declaration, other flags specified in the node override the template node's declaration of that flag.
