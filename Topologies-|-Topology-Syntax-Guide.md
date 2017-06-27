@@ -11,8 +11,8 @@ A Topology is the simulate-able structure in ns3-lxc. Topologies encompass Nodes
 - [application[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Applications-%7C-Topology-Syntax-Guide): List of applications to install/run on nodes, can also be declared in node declaration
 - [command[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Commands-%7C-Topology-Syntax-Guide): list of commands to run on nodes, mapped to an application if associated with one, can also be declared in node declaration
 - [ifacesProvided](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesProvided-%7C-Topology-Syntax-Guide): variable name declaration/association list of interfaces not connected to a link
-- ifacesAccepted: variable name declaration/association list of links accepting interfaces
-- acceptIface[s]: list of ifacesAccepted from sub topologies associated with an interface to connect to
+- [ifacesAccepted](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesAccepted-&-acceptIfaces-%7C-Topology-Syntax-Guide): variable name declaration/association list of links accepting interfaces
+- [acceptIface[s]](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesAccepted-&-acceptIfaces-%7C-Topology-Syntax-Guide): list of ifacesAccepted from sub topologies associated with an interface to connect to
 
 ## Basics
 One primary topology can be declared per file. For ease of use (especially for includes), the name of the file must be the name of the topology (caps on first letter optional). Example: the SimpleNetwork topology should be in the simpleNetwork.yaml file.
