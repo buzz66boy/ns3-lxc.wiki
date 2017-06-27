@@ -11,7 +11,7 @@ This guide is meant to complement the [**Topology Writing Tutorial**](https://gi
 - [Commands](https://github.com/buzz66boy/ns3-lxc/wiki/Commands-%7C-Topology-Syntax-Guide)
 - [Includes](https://github.com/buzz66boy/ns3-lxc/wiki/Include-%7C-Topology-Syntax-Guide)
 - Ifaces Accepted
-- Ifaces Provided
+- [Ifaces Provided](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesProvided-%7C-Topology-Syntax-Guide)
 - Accept Ifaces
 
 ### Supporting Flags
