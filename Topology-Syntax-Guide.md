@@ -13,13 +13,12 @@ This guide is meant to complement the [**Topology Writing Tutorial**](https://gi
 - Ifaces Accepted
 - Ifaces Provided
 - Accept Ifaces
-- Time
 
 ### Supporting Flags
-- time
+- [time](https://github.com/buzz66boy/ns3-lxc/wiki/Time-%7C-Topology-Syntax-Guide)
 - template
-- position[s]
-- rotation
+- [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide)
+- [rotation](https://github.com/buzz66boy/ns3-lxc/wiki/Rotation-%7C-Topology-Syntax-Guide)
 - type
 - iface[s]/interface[s]
 - latency
