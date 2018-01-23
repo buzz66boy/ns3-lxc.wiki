@@ -9,7 +9,7 @@ A list of useful pages is below.
 ## Tutorials
 - [Installing and Running ns3-lxc](https://github.com/buzz66boy/ns3-lxc/wiki/Install-&-Run-ns3-lxc)
 - [Topology Writing](https://github.com/buzz66boy/ns3-lxc/wiki/Topology-Writing)
-- Adding Application Support
+- [Adding Application Support](https://github.com/buzz66boy/ns3-lxc/wiki/Adding-Custom-Application-Support)
 - Adding Link Support
 - Adding Node Support
 
