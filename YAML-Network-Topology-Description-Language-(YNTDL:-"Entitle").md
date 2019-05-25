@@ -1,9 +1,9 @@
 A major portion of the ns3-lxc project was the work to develop a language that succinctly represents a network topology. This syntax, implemented in the YAML format, can have many applications well beyond the scope of a network simulation.
 
 ### Potential Applications:
-Automated network setup/deployment
-Automated application deployment
-Network configuration management
+* Automated network setup/deployment
+* Automated application deployment
+* Network configuration management
 
 ## The Goal
 The topology parser portion will be separated from ns3-lxc and provided as a standalone library. The syntax will be re-worked to facilitate use for other uses.
