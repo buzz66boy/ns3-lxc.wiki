@@ -2,7 +2,7 @@ Welcome to the ns3-lxc wiki!
 
 A list of useful pages is below.
 ## News
-Announcing [YNTDL - Entitle](https://github.com/buzz66boy/ns3-lxc/wiki/YAML-Network-Topology-Description-Language-(YNTDL:-%22Entitle%22))
+**25 May 2019**: Announcing [YNTDL - Entitle](https://github.com/buzz66boy/ns3-lxc/wiki/YAML-Network-Topology-Description-Language-(YNTDL:-%22Entitle%22))
 
 ## [Releases](https://github.com/buzz66boy/ns3-lxc/wiki/Releases)
 - Current Release [v0.1 (June 2017)](https://github.com/buzz66boy/ns3-lxc/wiki/Release-v0.1): [Download Link](https://github.com/buzz66boy/ns3-lxc/releases/tag/v0.1)
