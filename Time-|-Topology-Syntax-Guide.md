@@ -5,9 +5,8 @@ Times are not inherited, the time of the simulation to be used will be found in 
 ## Example
 
 ```yaml ### simpleTop.yaml
-time: 60
-
 SimpleTop:
+  time: 60
   node:
     - node1:
         iface: eth0
