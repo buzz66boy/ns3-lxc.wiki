@@ -40,8 +40,6 @@ This is a topology using many of the flags:
 includes:
   - singleLinkTop # fake topology, using it as a single node (with two eths) connected to a csma link with an iface Accepted
 
-time: 30 #seconds
-
 MyTopology:
   position: 100 0 0
   rotation: 90 #rotates node positions within top
